@@ -1,4 +1,7 @@
 # Documind AI
+ PDF Chatbot Architecture and Results - Watch Video
+ 
+ 
 
 Chat with your own PDFs. Each user only searches their own documents.
 
