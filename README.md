@@ -1,6 +1,7 @@
 # Documind AI
- PDF Chatbot Architecture and Results - Watch Video
- 
+
+ [![Watch the demo]([https://loom.com](https://www.loom.com/share/48ce59ba3b054a018caf74a6c37bc1a0))]([https://loom.com](https://www.loom.com/share/48ce59ba3b054a018caf74a6c37bc1a0))
+
  
 
 Chat with your own PDFs. Each user only searches their own documents.
