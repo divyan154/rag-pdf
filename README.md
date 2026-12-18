@@ -1,7 +1,8 @@
 # Documind AI
 
- [![Watch the demo]([https://loom.com](https://www.loom.com/share/48ce59ba3b054a018caf74a6c37bc1a0))]([https://loom.com](https://www.loom.com/share/48ce59ba3b054a018caf74a6c37bc1a0))
+[![DocuMind AI: PDF Chatbot Architecture and Results](https://cdn.loom.com/sessions/thumbnails/48ce59ba3b054a018caf74a6c37bc1a0-with-play.gif)](https://www.loom.com/share/48ce59ba3b054a018caf74a6c37bc1a0)
 
+[▶ Watch the demo on Loom: DocuMind AI, PDF Chatbot Architecture and Results](https://www.loom.com/share/48ce59ba3b054a018caf74a6c37bc1a0)
  
 
 Chat with your own PDFs. Each user only searches their own documents.
